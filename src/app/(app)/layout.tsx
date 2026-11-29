@@ -1,3 +1,4 @@
+import { FloatingHelpButton, HelpGuide } from "@/components/help/help-guide";
 import { CurrencyProvider } from "@/components/money";
 import { MobileNav, Sidebar } from "@/components/shell/sidebar";
 import { UserMenu } from "@/components/shell/user-menu";
@@ -42,6 +43,8 @@ export default async function AppLayout({ children }: LayoutProps<"/">) {
           </CurrencyProvider>
         </main>
       </div>
+      <HelpGuide settings={ctx.settings} />
+      <FloatingHelpButton />
     </div>
   );
 }
