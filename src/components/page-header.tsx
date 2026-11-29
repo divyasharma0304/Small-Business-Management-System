@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ChevronLeft } from "lucide-react";
+import { ScreenInfo } from "@/components/help/screen-info";
 
 export function PageHeader({
   title,
@@ -25,6 +26,7 @@ export function PageHeader({
         )}
         <div className="flex flex-wrap items-center gap-2">
           <h1 className="truncate text-2xl font-semibold tracking-tight">{title}</h1>
+          <ScreenInfo />
           {badge}
         </div>
         {description && <p className="mt-1 text-sm text-muted-foreground">{description}</p>}

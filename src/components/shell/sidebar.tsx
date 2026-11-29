@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Menu } from "lucide-react";
+import { SidebarHelpButton } from "@/components/help/help-guide";
 import { LogoMark } from "@/components/logo";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
@@ -76,7 +77,9 @@ export function Sidebar({ settings, brand, badges }: { settings: BusinessSetting
       <div className="flex-1 overflow-y-auto">
         <NavList settings={settings} badges={badges} />
       </div>
-      <p className="border-t px-4 py-3 text-xs text-muted-foreground">Velqora</p>
+      <div className="border-t px-3 py-2">
+        <SidebarHelpButton />
+      </div>
     </aside>
   );
 }
